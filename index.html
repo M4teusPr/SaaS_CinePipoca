@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CinePipoca | Streaming & Entretenimento</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;1,700&display=swap"
+        rel="stylesheet">
+
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Sidebar Menus Lateral -->
+    <aside class="sidebar">
+        <div class="sidebar-logo">
+            <i class="ph-fill ph-popcorn"></i>
+            <span>CinePipoca</span>
+        </div>
+
+        <nav class="sidebar-nav">
+            <h3 class="nav-title">Menu Principal</h3>
+            <a href="#inicio" class="nav-link active">
+                <i class="ph ph-house"></i> Início
+            </a>
+            <a href="#em-alta" class="nav-link">
+                <i class="ph ph-compass"></i> Descobrir
+            </a>
+            <a href="#filmes" class="nav-link">
+                <i class="ph ph-film-strip"></i> Filmes
+            </a>
+            <a href="#series" class="nav-link">
+                <i class="ph ph-television"></i> Séries
+            </a>
+            <a href="#animacoes" class="nav-link">
+                <i class="ph ph-mask-happy"></i> Animações
+            </a>
+
+            <h3 class="nav-title mt-top">Sua Biblioteca</h3>
+            <a href="#" class="nav-link">
+                <i class="ph ph-clock-counter-clockwise"></i> Recentes
+            </a>
+            <a href="#" class="nav-link">
+                <i class="ph ph-heart"></i> Favoritos
+            </a>
+            <a href="#" class="nav-link">
+                <i class="ph ph-download-simple"></i> Downloads
+            </a>
+        </nav>
+
+        <div class="sidebar-footer">
+            <a href="#" class="nav-link">
+                <i class="ph ph-gear"></i> Configurações
+            </a>
+            <a href="#" class="nav-link">
+                <i class="ph ph-sign-out"></i> Sair
+            </a>
+        </div>
+    </aside>
+
+    <!-- Container Principal -->
+    <div class="main-wrapper">
+
+        <!-- Topbar Barra Superior -->
+        <header class="topbar">
+            <div class="topbar-left">
+                <div class="search-box">
+                    <i class="ph ph-magnifying-glass"></i>
+                    <input type="text" placeholder="Buscar filmes, séries e mais...">
+                </div>
+            </div>
+
+            <!-- Navegação Superior -->
+            <nav class="topbar-nav">
+                <a href="#filmes">Filmes</a>
+                <a href="#series">Séries</a>
+                <a href="#animacoes">Animações</a>
+                <a href="#lancamentos">Lançamentos</a>
+                <a href="#em-breve">Em breve</a>
+            </nav>
+
+            <div class="topbar-right">
+                <button class="icon-btn"><i class="ph ph-bell"></i></button>
+                <div class="user-profile">
+                    <img src="https://ui-avatars.com/api/?name=User&background=0b1b36&color=4ca1af" alt="Profile">
+                </div>
+            </div>
+        </header>
+
+        <!-- Conteúdo da Página -->
+        <main class="content">
+
+            <!-- Hero / Destaque Principal -->
+            <section class="hero-section" id="inicio">
+                <div class="hero-content">
+                    <span class="badge">Novo Lançamento</span>
+                    <h1 class="hero-title">O Silêncio das Estrelas</h1>
+                    <div class="hero-meta">
+                        <span><i class="ph-fill ph-star"></i> 4.9</span>
+                        <span>2026</span>
+                        <span>Ficção Científica</span>
+                        <span>2h 14m</span>
+                    </div>
+                    <p class="hero-desc">Uma jornada épica através do cosmos desconhecido. Quando a humanidade recebe um
+                        sinal misterioso da galáxia de Andrômeda, uma equipe de especialistas parte para descobrir seus
+                        segredos.</p>
+                    <div class="hero-actions">
+                        <button class="btn btn-primary"><i class="ph-fill ph-play-circle"></i> Assistir Agora</button>
+                        <button class="btn btn-secondary"><i class="ph ph-plus"></i> Minha Lista</button>
+                    </div>
+                </div>
+                <!-- Efeito visual escurecendo imagem de fundo no CSS -->
+                <div class="hero-overlay"></div>
+            </section>
+
+            <!-- Trilhos de Categorias -->
+            <section class="category-row" id="em-alta">
+                <div class="row-header">
+                    <h2>Em Alta</h2>
+                    <a href="#" class="view-all">Ver tudo <i class="ph ph-caret-right"></i></a>
+                </div>
+                <div class="row-container">
+                    <button class="slider-btn left-btn"><i class="ph ph-caret-left"></i></button>
+                    <div class="movies-slider">
+                        <div class="movie-card"><img
+                                src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&q=80&w=400&h=600"
+                                alt="Filme 1">
+                            <div class="movie-info">
+                                <h4>O Regresso</h4><span>Ação</span>
+                            </div>
+                        </div>
+                        <div class="movie-card"><img
+                                src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&q=80&w=400&h=600"
+                                alt="Filme 2">
+                            <div class="movie-info">
+                                <h4>Cinemas Clássicos</h4><span>Drama</span>
+                            </div>
+                        </div>
+                        <div class="movie-card"><img
+                                src="https://images.unsplash.com/photo-1626814026160-2237a95fc5a0?auto=format&fit=crop&q=80&w=400&h=600"
+                                alt="Filme 3">
+                            <div class="movie-info">
+                                <h4>Mistério Antigo</h4><span>Suspense</span>
+                            </div>
+                        </div>
+                        <div class="movie-card"><img
+                                src="https://images.unsplash.com/photo-1616530940355-351fabd9524b?auto=format&fit=crop&q=80&w=400&h=600"
+                                alt="Filme 4">
+                            <div class="movie-info">
+                                <h4>Luzes da Cidade</h4><span>Romance</span>
+                            </div>
+                        </div>
+                        <div class="movie-card"><img
+                                src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&q=80&w=400&h=600"
+                                alt="Filme 5">
+                            <div class="movie-info">
+                                <h4>Horizontes</h4><span>Aventura</span>
+                            </div>
+                        </div>
+                        <div class="movie-card"><img
+                                src="https://images.unsplash.com/photo-1542204165-65bf26472b9b?auto=format&fit=crop&q=80&w=400&h=600"
+                                alt="Filme 6">
+                            <div class="movie-info">
+                                <h4>Neve Sombria</h4><span>Terror</span>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="slider-btn right-btn"><i class="ph ph-caret-right"></i></button>
+                </div>
+            </section>
+
+            <section class="category-row" id="filmes">
+                <div class="row-header">
+                    <h2>Filmes em Destaque</h2>
+                    <a href="#" class="view-all">Ver tudo <i class="ph ph-caret-right"></i></a>
+                </div>
+                <div class="row-container">
+                    <button class="slider-btn left-btn"><i class="ph ph-caret-left"></i></button>
+                    <div class="movies-slider">
+                        <div class="movie-card"><img
+                                src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=400&h=600"
+                                alt="Filme 1">
+                            <div class="movie-info">
+                                <h4>Espaço Sideral</h4><span>Ficção Científica</span>
+                            </div>
+                        </div>
+                        <div class="movie-card"><img
+                                src="https://images.unsplash.com/photo-1605806616949-1e87b487cb2a?auto=format&fit=crop&q=80&w=400&h=600"
+                                alt="Filme 2">
+                            <div class="movie-info">
+                                <h4>Casa Sombria</h4><span>Terror</span>
+                            </div>
+                        </div>
+                        <div class="movie-card"><img
+                                src="https://images.unsplash.com/photo-1614730321146-b6fa6a46bcb4?auto=format&fit=crop&q=80&w=400&h=600"
+                                alt="Filme 3">
+                            <div class="movie-info">
+                                <h4>Marte</h4><span>Aventura Espacial</span>
+                            </div>
+                        </div>
+                        <div class="movie-card"><img
+                                src="https://images.unsplash.com/photo-1509233725247-49e657c54213?auto=format&fit=crop&q=80&w=400&h=600"
+                                alt="Filme 4">
+                            <div class="movie-info">
+                                <h4>Lendas</h4><span>Suspense</span>
+                            </div>
+                        </div>
+                        <div class="movie-card"><img
+                                src="https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&q=80&w=400&h=600"
+                                alt="Filme 5">
+                            <div class="movie-info">
+                                <h4>Buraco Negro</h4><span>Sci-Fi</span>
+                            </div>
+                        </div>
+                        <div class="movie-card"><img
+                                src="https://images.unsplash.com/photo-1616422285623-1498b8b9baaf?auto=format&fit=crop&q=80&w=400&h=600"
+                                alt="Filme 6">
+                            <div class="movie-info">
+                                <h4>Pesadelo</h4><span>Terror Psicológico</span>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="slider-btn right-btn"><i class="ph ph-caret-right"></i></button>
+                </div>
+            </section>
+
+            <section class="category-row" id="series">
+                <div class="row-header">
+                    <h2>Séries Aclamadas</h2>
+                    <a href="#" class="view-all">Ver tudo <i class="ph ph-caret-right"></i></a>
+                </div>
+                <div class="row-container">
+                    <button class="slider-btn left-btn"><i class="ph ph-caret-left"></i></button>
+                    <div class="movies-slider">
+                        <div class="movie-card"><img src="https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?auto=format&fit=crop&q=80&w=400&h=600" alt="Série 1"><div class="movie-info"><h4>Mistérios Urbanos</h4><span>Série • Drama</span></div></div>
+                        <div class="movie-card"><img src="https://images.unsplash.com/photo-1627465688839-4458ba514bbf?auto=format&fit=crop&q=80&w=400&h=600" alt="Série 2"><div class="movie-info"><h4>O Agente</h4><span>Série • Ação</span></div></div>
+                        <div class="movie-card"><img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86fee3?auto=format&fit=crop&q=80&w=400&h=600" alt="Série 3"><div class="movie-info"><h4>Mundos Ocultos</h4><span>Série • Fantasia</span></div></div>
+                        <div class="movie-card"><img src="https://images.unsplash.com/photo-1502809737437-1d85c70dd2ca?auto=format&fit=crop&q=80&w=400&h=600" alt="Série 4"><div class="movie-info"><h4>A Corporação</h4><span>Série • Suspense</span></div></div>
+                        <div class="movie-card"><img src="https://images.unsplash.com/photo-1498747946579-bde604cb8f44?auto=format&fit=crop&q=80&w=400&h=600" alt="Série 5"><div class="movie-info"><h4>Linha de Frente</h4><span>Série • Guerra</span></div></div>
+                        <div class="movie-card"><img src="https://images.unsplash.com/photo-1560155016-bd4879ae8f21?auto=format&fit=crop&q=80&w=400&h=600" alt="Série 6"><div class="movie-info"><h4>Detetive Sombrio</h4><span>Série • Crime</span></div></div>
+                    </div>
+                    <button class="slider-btn right-btn"><i class="ph ph-caret-right"></i></button>
+                </div>
+            </section>
+
+            <section class="category-row" id="animacoes">
+                <div class="row-header">
+                    <h2>Animações</h2>
+                    <a href="#" class="view-all">Ver tudo <i class="ph ph-caret-right"></i></a>
+                </div>
+                <div class="row-container">
+                    <button class="slider-btn left-btn"><i class="ph ph-caret-left"></i></button>
+                    <div class="movies-slider">
+                        <div class="movie-card"><img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&q=80&w=400&h=600" alt="Animação 1"><div class="movie-info"><h4>Planeta Mágico</h4><span>Animação</span></div></div>
+                        <div class="movie-card"><img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&q=80&w=400&h=600" alt="Animação 2"><div class="movie-info"><h4>Gato Robô</h4><span>Animação</span></div></div>
+                        <div class="movie-card"><img src="https://images.unsplash.com/photo-1616430335031-15570072ab8e?auto=format&fit=crop&q=80&w=400&h=600" alt="Animação 3"><div class="movie-info"><h4>Fadas</h4><span>Animação</span></div></div>
+                        <div class="movie-card"><img src="https://images.unsplash.com/photo-1563820295624-9b2f672322c3?auto=format&fit=crop&q=80&w=400&h=600" alt="Animação 4"><div class="movie-info"><h4>Aventura Espacial</h4><span>Animação</span></div></div>
+                        <div class="movie-card"><img src="https://images.unsplash.com/photo-1581833971358-2c8b550f87b3?auto=format&fit=crop&q=80&w=400&h=600" alt="Animação 5"><div class="movie-info"><h4>Reino de Fogo</h4><span>Animação</span></div></div>
+                        <div class="movie-card"><img src="https://images.unsplash.com/photo-1627856013091-fed6e4e30025?auto=format&fit=crop&q=80&w=400&h=600" alt="Animação 6"><div class="movie-info"><h4>Amigos do Mar</h4><span>Animação</span></div></div>
+                    </div>
+                    <button class="slider-btn right-btn"><i class="ph ph-caret-right"></i></button>
+                </div>
+            </section>
+
+            <section class="category-row" id="lancamentos">
+                <div class="row-header">
+                    <h2>Lançamentos Recentes</h2>
+                    <a href="#" class="view-all">Ver tudo <i class="ph ph-caret-right"></i></a>
+                </div>
+                <div class="row-container">
+                    <button class="slider-btn left-btn"><i class="ph ph-caret-left"></i></button>
+                    <div class="movies-slider">
+                        <div class="movie-card"><img src="https://images.unsplash.com/photo-1616530940355-351fabd9524b?auto=format&fit=crop&q=80&w=400&h=600" alt="New 1"><div class="movie-info"><h4>Trovão</h4><span>Ação</span></div></div>
+                        <div class="movie-card"><img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&q=80&w=400&h=600" alt="New 2"><div class="movie-info"><h4>Vidas Cruzadas</h4><span>Drama</span></div></div>
+                        <div class="movie-card"><img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&q=80&w=400&h=600" alt="New 3"><div class="movie-info"><h4>Corrida Cega</h4><span>Suspense</span></div></div>
+                        <div class="movie-card"><img src="https://images.unsplash.com/photo-1542204165-65bf26472b9b?auto=format&fit=crop&q=80&w=400&h=600" alt="New 4"><div class="movie-info"><h4>Isolados</h4><span>Terror</span></div></div>
+                        <div class="movie-card"><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&q=80&w=400&h=600" alt="New 5"><div class="movie-info"><h4>A Montanha</h4><span>Aventura</span></div></div>
+                        <div class="movie-card"><img src="https://images.unsplash.com/photo-1626814026160-2237a95fc5a0?auto=format&fit=crop&q=80&w=400&h=600" alt="New 6"><div class="movie-info"><h4>O Enigma</h4><span>Mistério</span></div></div>
+                    </div>
+                    <button class="slider-btn right-btn"><i class="ph ph-caret-right"></i></button>
+                </div>
+            </section>
+
+            <section class="category-row pb-large" id="em-breve">
+                <div class="row-header">
+                    <h2>Em breve</h2>
+                    <a href="#" class="view-all">Ver tudo <i class="ph ph-caret-right"></i></a>
+                </div>
+                <div class="row-container">
+                    <button class="slider-btn left-btn"><i class="ph ph-caret-left"></i></button>
+                    <div class="movies-slider">
+                        <div class="movie-card"><img src="https://images.unsplash.com/photo-1518364538800-6bae3c2ea0f2?auto=format&fit=crop&q=80&w=400&h=600" alt="Soon 1"><div class="movie-info"><h4>Eclipse</h4><span>Em Breve</span></div></div>
+                        <div class="movie-card"><img src="https://images.unsplash.com/photo-1505635552518-3448ff116af3?auto=format&fit=crop&q=80&w=400&h=600" alt="Soon 2"><div class="movie-info"><h4>Caminhos</h4><span>Em Breve</span></div></div>
+                        <div class="movie-card"><img src="https://images.unsplash.com/photo-1509233725247-49e657c54213?auto=format&fit=crop&q=80&w=400&h=600" alt="Soon 3"><div class="movie-info"><h4>Legado</h4><span>Em Breve</span></div></div>
+                        <div class="movie-card"><img src="https://images.unsplash.com/photo-1621252179027-94459d278660?auto=format&fit=crop&q=80&w=400&h=600" alt="Soon 4"><div class="movie-info"><h4>O Início</h4><span>Em Breve</span></div></div>
+                        <div class="movie-card"><img src="https://images.unsplash.com/photo-1510253687731-dafc6be8bd67?auto=format&fit=crop&q=80&w=400&h=600" alt="Soon 5"><div class="movie-info"><h4>Ventos do Norte</h4><span>Em Breve</span></div></div>
+                        <div class="movie-card"><img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&q=80&w=400&h=600" alt="Soon 6"><div class="movie-info"><h4>Além do Horizonte</h4><span>Em Breve</span></div></div>
+                    </div>
+                    <button class="slider-btn right-btn"><i class="ph ph-caret-right"></i></button>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
